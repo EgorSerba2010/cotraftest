@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎄 Тест: насколько хорошо ты знаешь котрафа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Контейнер для множества снежинок -->
+<div class="snowflakes" id="snowflakes" aria-hidden="true"></div>
+
+<div class="quiz-container">
+    <!-- Нарядная ёлка сверху -->
+    <div class="tree-wrapper" aria-hidden="true">
+        <div class="christmas-tree">
+            <div class="star">⭐</div>
+            <div class="tree-layer top">
+                <span class="ornament red"></span>
+            </div>
+            <div class="tree-layer middle">
+                <span class="ornament gold"></span>
+                <span class="ornament blue"></span>
+            </div>
+            <div class="tree-layer bottom">
+                <span class="ornament red"></span>
+                <span class="ornament gold"></span>
+                <span class="ornament blue"></span>
+            </div>
+            <div class="trunk"></div>
+        </div>
+    </div>
+
+    <!-- Стартовый экран -->
+    <div id="start-screen" class="start-screen">
+        <h1>🎄 Тест: насколько хорошо ты знаешь котрафа?</h1>
+        <button id="start-btn" class="start-btn">Летс гоу! 🚀</button>
+    </div>
+
+    <!-- Экран викторины -->
+    <div id="quiz-screen" class="hidden">
+        <div class="header">
+            <div class="progress-text">
+                <span id="question-counter">🎄 Вопрос 1 из 10</span>
+                <span id="score-counter">Мандаринки: 0 🍊</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+        <h2 id="question-text">Текст вопроса</h2>
+        
+        <!-- Сетка 2 на 2 -->
+        <div class="options" id="options-container"></div>
+        
+        <!-- Надпись после ответа -->
+        <div id="feedback-text" class="feedback-text hidden"></div>
+        
+        <button id="next-btn" class="next-btn hidden">Го дальше ➔</button>
+    </div>
+
+    <!-- Экран результатов -->
+    <div id="result-screen" class="result-screen hidden">
+        <h1>✨ Финиш! ✨</h1>
+        <div class="score-circle" id="final-score">0 / 10</div>
+        <p class="result-message" id="result-message">Итоги подведены!</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
